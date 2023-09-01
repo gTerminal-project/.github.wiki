@@ -28,7 +28,7 @@ Here you can find a list of the basic command gTerminal is shipped with:
 
 > [!NOTE]  
 > gTerminal also has the "main"-repository installed, together with the previous listed modules in the "_"-repository.
-> These commands are not listed here, please see [here](https://github.com/gTerminal-project/modules/blob/main/GeneratedDocs.md) for the corresponding API docs.
+> These commands are not listed here, please see [here](https://github.com/gTerminal-project/modules/blob/main/GeneratedDocs.md) for the corresponding docs.
 
 ## Own Repo and modules
 
