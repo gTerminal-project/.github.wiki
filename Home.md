@@ -1,3 +1,5 @@
-Welcome to the gTerminal wiki!
+You can:
 
-Use gTerminal online [here](https://gterminal-project.github.io/) to try it out!
+* [try out gTerminal](https://gterminal.js.org/)
+* [read the basics](Basics)
+* [read about the module system](Module-System)
